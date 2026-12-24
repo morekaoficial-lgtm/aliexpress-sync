@@ -1,0 +1,13 @@
+{
+  "name": "aliexpress-sync",
+  "version": "1.0.0",
+  "description": "Base de la integración directa AliExpress Open Platform (app Seller-inhouse Developer): pedidos AliExpress -> Bsale y precios/stock Bsale -> AliExpress. Las credenciales viven en el .env del servidor, nunca en el repo.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true
+}
